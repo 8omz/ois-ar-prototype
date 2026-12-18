@@ -1,0 +1,79 @@
+{
+  "schema": "ois.generated-cache/0.1",
+  "generatedUtc": "2026-12-18T00:44:20Z",
+  "notes": [
+    "ai_mid_century_armchair: fell back to chairModernFrameCushion.glb (Gradio error on generate_glb: null)",
+    "ai_potted_fiddle_leaf_fig: fell back to pottedPlant.glb (Gradio error on preprocess_image: null)"
+  ],
+  "items": [
+    {
+      "id": "ai_mid_century_armchair",
+      "prompt": "Mid-century modern armchair, walnut wood frame, olive green fabric cushion",
+      "displayName": "Mid-Century Armchair (Cached Fallback)",
+      "category": "Seating",
+      "glbFile": "mid_century_armchair.glb",
+      "provider": "CC0 Fallback (Kenney \u2014 HF ZeroGPU unavailable/rate-limited)",
+      "license": "CC0-1.0",
+      "isPreGenerated": true,
+      "targetHeightCm": 82,
+      "generationSeconds": 0.0,
+      "keywords": [
+        "armchair",
+        "chair",
+        "mid-century",
+        "walnut",
+        "olive",
+        "sofa",
+        "seat"
+      ],
+      "metrics": {
+        "fileSizeBytes": 18592,
+        "fileSizeMB": 0.018,
+        "meshCount": 1,
+        "triangles": 284,
+        "vertices": 832,
+        "imageCount": 0,
+        "rawBoundsMeters": [
+          0.2,
+          0.46,
+          0.2
+        ]
+      }
+    },
+    {
+      "id": "ai_potted_fiddle_leaf_fig",
+      "prompt": "Potted fiddle-leaf fig in a ceramic planter",
+      "displayName": "Potted Fiddle-Leaf Fig (Cached Fallback)",
+      "category": "Decor",
+      "glbFile": "potted_fiddle_leaf_fig.glb",
+      "provider": "CC0 Fallback (Kenney \u2014 HF ZeroGPU unavailable/rate-limited)",
+      "license": "CC0-1.0",
+      "isPreGenerated": true,
+      "targetHeightCm": 125,
+      "generationSeconds": 0.0,
+      "keywords": [
+        "plant",
+        "fig",
+        "fiddle",
+        "pot",
+        "planter",
+        "ceramic",
+        "tree",
+        "decor"
+      ],
+      "metrics": {
+        "fileSizeBytes": 7576,
+        "fileSizeMB": 0.007,
+        "meshCount": 2,
+        "triangles": 60,
+        "vertices": 192,
+        "imageCount": 0,
+        "rawBoundsMeters": [
+          0.255,
+          0.5358,
+          0.291
+        ]
+      }
+    }
+  ]
+}
