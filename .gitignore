@@ -1,0 +1,51 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+ar-poc/Library/
+ar-poc/Temp/
+ar-poc/Obj/
+ar-poc/Builds/
+ar-poc/Logs/
+ar-poc/UserSettings/
+ar-poc/MemoryCaptures/
+ar-poc/Recordings/
+
+# Asset store / cache / IDE
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.vscode/
+.idea/
+ExportedObj/
+.consulo/
+
+# Secrets (never commit API keys)
+ar-poc/Assets/_OIS/Secrets/*.asset
+!ar-poc/Assets/_OIS/Secrets/*.example.asset
+
+# Local builds & temporary recordings
+demo_recording/
+*.apk
+*.aab
+*.ipa
+crashlytics-build.properties
+sysinfo.txt

@@ -1,0 +1,94 @@
+{
+  "schema": "ois.roomlayout/0.1",
+  "units": "meters",
+  "coordinateSystem": "unity-lh-yup",
+  "source": {
+    "kind": "xr-simulation",
+    "device": "editor",
+    "capturedUtc": "2026-12-17T23:45:00Z"
+  },
+  "levels": [
+    {
+      "id": "L0",
+      "elevation": 0.0,
+      "ceilingHeight": 2.6,
+      "floor": {
+        "polygon": [
+          [0.0, 0.0],
+          [4.4, 0.0],
+          [4.4, 3.8],
+          [0.0, 3.8]
+        ]
+      },
+      "walls": [
+        {
+          "id": "w1",
+          "a": [0.0, 0.0],
+          "b": [4.4, 0.0],
+          "height": 2.6,
+          "thickness": 0.1,
+          "color": "#E8E4DC"
+        },
+        {
+          "id": "w2",
+          "a": [4.4, 0.0],
+          "b": [4.4, 3.8],
+          "height": 2.6,
+          "thickness": 0.1,
+          "color": "#D4DDD3"
+        },
+        {
+          "id": "w3",
+          "a": [4.4, 3.8],
+          "b": [0.0, 3.8],
+          "height": 2.6,
+          "thickness": 0.1,
+          "color": "#E8E4DC"
+        },
+        {
+          "id": "w4",
+          "a": [0.0, 3.8],
+          "b": [0.0, 0.0],
+          "height": 2.6,
+          "thickness": 0.1,
+          "color": "#E8E4DC"
+        }
+      ],
+      "openings": [
+        {
+          "type": "door",
+          "wall": "w1",
+          "offset": 1.1,
+          "width": 0.9,
+          "height": 2.05
+        }
+      ],
+      "furniture": [
+        {
+          "id": "f1",
+          "catalogId": "sofa_modern",
+          "source": "stock",
+          "position": [2.1, 0.0, 3.05],
+          "rotationY": 180.0,
+          "scale": [1.0, 1.0, 1.0]
+        },
+        {
+          "id": "f2",
+          "catalogId": "coffee_table",
+          "source": "stock",
+          "position": [2.1, 0.0, 2.0],
+          "rotationY": 0.0,
+          "scale": [1.0, 1.0, 1.0]
+        },
+        {
+          "id": "f3",
+          "catalogId": "ai_mid_century_armchair",
+          "source": "pre-generated",
+          "position": [0.95, 0.0, 2.15],
+          "rotationY": 125.0,
+          "scale": [1.0, 1.0, 1.0]
+        }
+      ]
+    }
+  ]
+}
