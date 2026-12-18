@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a92e7b8c7c38d54eb5eedca15991b2a, type: 3}
+  m_Name: area_rug
+  m_EditorClassIdentifier: Assembly-CSharp::OIS.Catalog.FurnitureDefinition
+  Id: area_rug
+  DisplayName: Area Rug
+  Category: Decor
+  Prefab: {fileID: 7596059634748531708, guid: e1710e58959cb244e9bca928a43f01a7, type: 3}
+  GlbPath: 
+  RealWorldSizeMeters: {x: 2.3550003, y: 0.015, z: 1.3800001}
+  Source: 0
+  ProviderName: Kenney CC0

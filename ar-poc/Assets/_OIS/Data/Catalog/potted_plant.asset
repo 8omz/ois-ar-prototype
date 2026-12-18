@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a92e7b8c7c38d54eb5eedca15991b2a, type: 3}
+  m_Name: potted_plant
+  m_EditorClassIdentifier: Assembly-CSharp::OIS.Catalog.FurnitureDefinition
+  Id: potted_plant
+  DisplayName: Potted Plant
+  Category: Decor
+  Prefab: {fileID: 915734615414428917, guid: d5f7889c369f90842bc26027e8dc1b46, type: 3}
+  GlbPath: 
+  RealWorldSizeMeters: {x: 0.2756052, y: 0.85000014, z: 0.3138186}
+  Source: 0
+  ProviderName: Kenney CC0
